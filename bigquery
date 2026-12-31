@@ -1,0 +1,17 @@
+# checking the data
+SELECT *
+FROM walmart_db.walmart_data
+LIMIT 5;
+
+# checking of the data have null values on important columns such as unit_price and quantity
+SELECT *
+FROM walmart_db.walmart_data
+WHERE unit_price IS NULL;
+
+SELECT *
+FROM walmart_db.walmart_data
+WHERE quantity IS NULL;
+
+# deleting the rows in which the columns are null (because they will affect our calculations
+DELETE FROM walmart_db.walmart_data
+WHERE quantity IS NULL OR unit_price IS NULL OR payment_method IS NULL;
