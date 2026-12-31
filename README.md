@@ -24,3 +24,8 @@ The dataset have the following columns:<br>
 <li>The data rep will be connected to DataStudio with view tables</li>
 
 ## BigQuery
+The advantage of using BigQuery as a data source is that the dashboard will run faster and, in the future, it can be used to upload the database automatically, increasing the efficience of the decision-making process.
+
+The whole process is on: [bigquery](bigquery)
+
+## Dashboard: Using DataStudio
